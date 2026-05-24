@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Expo / build output
+.expo/
+**/.expo/
+dist/
+web-build/
+*.tsbuildinfo
+
+# Local environment / secrets
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Native/generated app folders
+ios/
+android/
+
+# Logs and local tool state
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+.DS_Store
+.claude/
